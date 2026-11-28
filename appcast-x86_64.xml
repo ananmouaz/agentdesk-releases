@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.43.0</title>
-      <pubDate>Sat, 28 Nov 2026 18:14:44 +0000</pubDate>
-      <sparkle:version>345</sparkle:version>
-      <sparkle:shortVersionString>0.43.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.44.0</title>
+      <pubDate>Sat, 28 Nov 2026 21:45:48 +0000</pubDate>
+      <sparkle:version>347</sparkle:version>
+      <sparkle:shortVersionString>0.44.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>watch your agent use its browser live</li>
+<li>review web apps and hand findings to an agent</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.43.0/AgentDesk-x86_64.dmg" sparkle:edSignature="CI+KwlOx6jNgBb7TsTDFNt4m8bjmLXRxTTikDkNSom+79hngVRT1Mgcs5RK2h6ae6Bb4WfqEc51yd72oJY2kBA==" length="469607627" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.44.0/AgentDesk-x86_64.dmg" sparkle:edSignature="MbPpHZWMg3OnIa+BTSAT3onzxdPoDM+IdqEgJvlHmQ50OXIb9egvkiGISVudj3rau0ejgRdrqmzOGvEkiB+2Aw==" length="469607063" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
