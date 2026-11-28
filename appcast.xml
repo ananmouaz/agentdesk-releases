@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.44.0</title>
-      <pubDate>Sat, 28 Nov 2026 21:54:13 +0000</pubDate>
-      <sparkle:version>347</sparkle:version>
-      <sparkle:shortVersionString>0.44.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.44.1</title>
+      <pubDate>Sat, 28 Nov 2026 22:28:40 +0000</pubDate>
+      <sparkle:version>349</sparkle:version>
+      <sparkle:shortVersionString>0.44.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Features</h3>
-<li>review web apps and hand findings to an agent</li>
+<h3>Bug Fixes</h3>
+<li>after a restart, agents get your full original task back</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.44.0/AgentDesk.dmg" sparkle:edSignature="89PCik7wafwv8kYIgKcUHW0y39nQt5BdIBbKD3hgHsQCCZ2QZ9D2sGCeF1WaUEOYLcVlk+9yj9TOVrzeNZnbAw==" length="847298201" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.44.1/AgentDesk.dmg" sparkle:edSignature="UXhUMfZbvN6pZynIlY3XKdQfBFNFFcV8x6B5f2dT94Qw/USekGJtARoBr3wrJmBxidgIdm41SfI1Mu7AfjDZDg==" length="847309259" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
