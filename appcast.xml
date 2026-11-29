@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.46.0</title>
-      <pubDate>Sun, 29 Nov 2026 16:15:33 +0000</pubDate>
-      <sparkle:version>355</sparkle:version>
-      <sparkle:shortVersionString>0.46.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.46.1</title>
+      <pubDate>Sun, 29 Nov 2026 16:39:35 +0000</pubDate>
+      <sparkle:version>357</sparkle:version>
+      <sparkle:shortVersionString>0.46.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Features</h3>
-<li>see failed checks in your chat</li>
+<h3>Bug Fixes</h3>
+<li>freezes leave a clearer record, and reading back a chat can no longer loop</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.46.0/AgentDesk.dmg" sparkle:edSignature="96hJFul2BBhNBiXDHogeiSNLqKB8UvEEGR0IKPgQuEI/oL/h4O1c7bn1vLPBenpdSF/2sTYlJ0BgtlTBeKASCA==" length="873915613" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.46.1/AgentDesk.dmg" sparkle:edSignature="BsCezWLLsdmP7R7nXA6baNus3L64R2BjFBKa8c3aq6NN6CBz+O/WlR3Lyk3uIiF0tn0mG9TG8SsLFU8BBJeLDw==" length="873930474" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
