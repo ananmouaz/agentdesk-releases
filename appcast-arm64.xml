@@ -3,17 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.45.0</title>
-      <pubDate>Sat, 28 Nov 2026 22:52:02 +0000</pubDate>
-      <sparkle:version>351</sparkle:version>
-      <sparkle:shortVersionString>0.45.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.45.1</title>
+      <pubDate>Sun, 29 Nov 2026 15:19:23 +0000</pubDate>
+      <sparkle:version>353</sparkle:version>
+      <sparkle:shortVersionString>0.45.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Features</h3>
-<li>connect accounts for read-only automations</li>
-<li>connect accounts for read-only routines</li>
+<h3>Bug Fixes</h3>
+<li>agents run on the latest Claude and Codex updates</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.45.0/AgentDesk-arm64.dmg" sparkle:edSignature="mjiWEHDO/pATPUkfvLvuRUreb5qWr1+ZAHJjfjRQjXyP7LhRnRbskTd35oaAgLZ2yDa9bCtqZkRB4WXr2NdNDA==" length="442954080" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.45.1/AgentDesk-arm64.dmg" sparkle:edSignature="k77MO8/0VuA8lx3oMUi9H73RbI7Ra5hYx1Vdpvmj0TdWYxwEFV3ja3OjaJ5sBGGQSulSlhyCzF2aDU2Ugo/6CQ==" length="456234630" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
