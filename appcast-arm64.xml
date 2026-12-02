@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.47.1</title>
-      <pubDate>Wed, 02 Dec 2026 20:12:14 +0000</pubDate>
-      <sparkle:version>361</sparkle:version>
-      <sparkle:shortVersionString>0.47.1</sparkle:shortVersionString>
+      <title>AgentDesk 0.47.2</title>
+      <pubDate>Wed, 02 Dec 2026 20:42:42 +0000</pubDate>
+      <sparkle:version>363</sparkle:version>
+      <sparkle:shortVersionString>0.47.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Bug Fixes</h3>
-<li>keep chat scrolling responsive</li>
+<li>keep chats readable during reconnect</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.47.1/AgentDesk-arm64.dmg" sparkle:edSignature="uC/PBYowZZFUMroO9MQmV2LZmKn5S9iWuob+/JvTuRSgQykF6mK5qYLY0s+wAlxKhrj7wfktMDC1+tP4TRSTDA==" length="458066489" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.47.2/AgentDesk-arm64.dmg" sparkle:edSignature="rR5XkNZ3CX0a2Tg7W2vHqPAqGYyH0Ja66yErWeu7Jj1huP4p7aaIYTC1p9fE1qGQp2NnyI1usPRCZ9ma+ZBdDA==" length="458031702" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
