@@ -3,16 +3,17 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.48.0</title>
-      <pubDate>Sun, 06 Dec 2026 20:59:20 +0000</pubDate>
-      <sparkle:version>365</sparkle:version>
-      <sparkle:shortVersionString>0.48.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.49.0</title>
+      <pubDate>Sun, 06 Dec 2026 21:32:46 +0000</pubDate>
+      <sparkle:version>367</sparkle:version>
+      <sparkle:shortVersionString>0.49.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>agents design screens and animations like a designer</li>
+<li>a taste library of design references agents can see</li>
+<li>keep a taste library of designs you like, and agents look at them before they design</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.48.0/AgentDesk-arm64.dmg" sparkle:edSignature="y55Dr9di0yjwxsuq4dWN3/Rpy8KJVGgUXuAZFJG5Sfr6cjnLvPatfJ6XvvWdKxHKz+02vOXo9jDqpOljzGM6BA==" length="456662098" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.49.0/AgentDesk-arm64.dmg" sparkle:edSignature="ZxrU6D2TLhp1ehU8YxEgPP+TMjL5zzmSp4rXNsMlsA4jIop+VJn/WwXnyzQUZv4q+IaSboee0yl70b/598IgBw==" length="456886249" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
