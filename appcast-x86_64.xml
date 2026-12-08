@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.50.1</title>
-      <pubDate>Tue, 08 Dec 2026 10:29:45 +0000</pubDate>
-      <sparkle:version>372</sparkle:version>
-      <sparkle:shortVersionString>0.50.1</sparkle:shortVersionString>
+      <title>AgentDesk 0.51.1</title>
+      <pubDate>Tue, 08 Dec 2026 13:04:16 +0000</pubDate>
+      <sparkle:version>376</sparkle:version>
+      <sparkle:shortVersionString>0.51.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Bug Fixes</h3>
-<li>the app no longer freezes while an agent works in the open chat</li>
+<li>the app no longer freezes for good while a chat is open</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.50.1/AgentDesk-x86_64.dmg" sparkle:edSignature="eUZ0tiJvIS5NMl14Ls9Hh/0VVWEZuyb5BZuy5FmgjKs1MA36ycz07Dz8Z6phoxmaXWpFruMyyW00p2M8RLKVBw==" length="483564494" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.51.1/AgentDesk-x86_64.dmg" sparkle:edSignature="KoTRSln6o1M6zU/CcqUGBH2GhVcpG/kDvcdPROnhIbCZHX2yrWuHflRy6vjqJhsbzVAtbZgs0mz83V37lNM1BQ==" length="484726081" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
