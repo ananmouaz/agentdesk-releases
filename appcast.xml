@@ -3,16 +3,17 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.52.0</title>
-      <pubDate>Tue, 08 Dec 2026 13:53:25 +0000</pubDate>
-      <sparkle:version>378</sparkle:version>
-      <sparkle:shortVersionString>0.52.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.53.0</title>
+      <pubDate>Tue, 08 Dec 2026 14:20:40 +0000</pubDate>
+      <sparkle:version>380</sparkle:version>
+      <sparkle:shortVersionString>0.53.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>reuse clipboard history from the island</li>
+<li>see what’s left before your usage limits reset</li>
+<li>show remaining usage and resets</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.52.0/AgentDesk.dmg" sparkle:edSignature="VvLckP+9R/os9JFZcSb3ldj7NVI3Yh7g6VeWJk8TNtcroH19eqO8d9TN2TvWXAcG0nHscisHAQBtfnTWR6X9Ag==" length="876180046" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.53.0/AgentDesk.dmg" sparkle:edSignature="zbizHzDJY1yMgf7JiwH8zcwJibNQy4iq1FcIqhtk8rh0EAj/KBXOfjYLiIpZ76R96hFPNdK0RT4DCqp5SrCnCQ==" length="876252497" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
