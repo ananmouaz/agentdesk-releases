@@ -3,17 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.53.0</title>
-      <pubDate>Tue, 08 Dec 2026 14:12:51 +0000</pubDate>
-      <sparkle:version>380</sparkle:version>
-      <sparkle:shortVersionString>0.53.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.53.1</title>
+      <pubDate>Tue, 08 Dec 2026 14:46:14 +0000</pubDate>
+      <sparkle:version>382</sparkle:version>
+      <sparkle:shortVersionString>0.53.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Features</h3>
-<li>see what’s left before your usage limits reset</li>
-<li>show remaining usage and resets</li>
+<h3>Bug Fixes</h3>
+<li>choose your Antigravity model</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.53.0/AgentDesk-arm64.dmg" sparkle:edSignature="yCWe8ZASbwSnGDtMK1vUi3DCV98hu0rx9PuOwvU0c7/chl6xIcO6DIAPksUkOlvSxA8Cgwe2tqW8Gr99615QDg==" length="458285554" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.53.1/AgentDesk-arm64.dmg" sparkle:edSignature="U1ikBVhINuddR2BK0L8DSge3DtWIKPnEGRGBuWUt4VpmtAN6cBtIbnJ4GMreSsh93mOSv6PQnfCrg2Xe3R8VAQ==" length="458287667" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
