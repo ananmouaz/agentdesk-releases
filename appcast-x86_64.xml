@@ -3,17 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.50.0</title>
-      <pubDate>Sun, 06 Dec 2026 22:05:14 +0000</pubDate>
-      <sparkle:version>369</sparkle:version>
-      <sparkle:shortVersionString>0.50.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.50.1</title>
+      <pubDate>Tue, 08 Dec 2026 10:29:45 +0000</pubDate>
+      <sparkle:version>372</sparkle:version>
+      <sparkle:shortVersionString>0.50.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Features</h3>
-<li>design tools for previews, motion, an independent critic and asset paths , closes #352</li>
-<li>agents screenshot and film their designs, and a separate critic picks the best one</li>
+<h3>Bug Fixes</h3>
+<li>the app no longer freezes while an agent works in the open chat</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.50.0/AgentDesk-x86_64.dmg" sparkle:edSignature="07aIKnuAfJY2AHyvJEFZ51gm1l1Ol3mLDtrB3Fgh591F0H7DdgKQf4ij4OxqsdYw52+fGlNzCtQlNY1O6sU/AQ==" length="483485489" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.50.1/AgentDesk-x86_64.dmg" sparkle:edSignature="eUZ0tiJvIS5NMl14Ls9Hh/0VVWEZuyb5BZuy5FmgjKs1MA36ycz07Dz8Z6phoxmaXWpFruMyyW00p2M8RLKVBw==" length="483564494" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
