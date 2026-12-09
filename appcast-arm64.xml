@@ -3,17 +3,17 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.54.1</title>
-      <pubDate>Wed, 09 Dec 2026 16:44:24 +0000</pubDate>
-      <sparkle:version>386</sparkle:version>
-      <sparkle:shortVersionString>0.54.1</sparkle:shortVersionString>
+      <title>AgentDesk 0.54.2</title>
+      <pubDate>Wed, 09 Dec 2026 17:15:07 +0000</pubDate>
+      <sparkle:version>388</sparkle:version>
+      <sparkle:shortVersionString>0.54.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Bug Fixes</h3>
-<li>usage shows how much you used, answers can include files, and Antigravity works in more spaces</li>
-<li>usage shows what you used, answers take files, Antigravity sign-ins can be shared</li>
+<li>limits show how much you've used, and you can attach files when answering an agent</li>
+<li>starting an agent no longer fails with "database is locked", and Fast mode can be chosen up front</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.54.1/AgentDesk-arm64.dmg" sparkle:edSignature="kb1B/5BEqxvDwSCHPDFK3dzn0mp9PPPU8t4ZkJQzL6TIy8bVZh0xr69vs1561FDF1QHIv1Y5bbgUf6rIF8RUCQ==" length="458341538" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.54.2/AgentDesk-arm64.dmg" sparkle:edSignature="lXXCx/jLRBA25N/MM9GQ6fgl4OJtjknXHPbUckKutHjG7UCLFa+p+2ElJaRYIkTgydGr5mrCQL3mQ6T1uWDsBA==" length="458335233" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
