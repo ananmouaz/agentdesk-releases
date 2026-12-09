@@ -3,16 +3,17 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.53.1</title>
-      <pubDate>Tue, 08 Dec 2026 14:47:00 +0000</pubDate>
-      <sparkle:version>382</sparkle:version>
-      <sparkle:shortVersionString>0.53.1</sparkle:shortVersionString>
+      <title>AgentDesk 0.54.1</title>
+      <pubDate>Wed, 09 Dec 2026 16:45:22 +0000</pubDate>
+      <sparkle:version>386</sparkle:version>
+      <sparkle:shortVersionString>0.54.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Bug Fixes</h3>
-<li>choose your Antigravity model</li>
+<li>usage shows how much you used, answers can include files, and Antigravity works in more spaces</li>
+<li>usage shows what you used, answers take files, Antigravity sign-ins can be shared</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.53.1/AgentDesk-x86_64.dmg" sparkle:edSignature="ucNdefQc05+qNVUNZF3s6aFxi+uGhZqhM6h4oCDqKgh/KE407q5/tB6wvbNVpmkgFUj821yCYHLB4UXeoOSuDA==" length="484896641" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.54.1/AgentDesk-x86_64.dmg" sparkle:edSignature="h2Yzr6QxsA79BYMvEw2gX1LS4mZ9oWwe0veTHNlv4JwTXrGFImUUQlY9kF3GqRwr7HUSyXdg4Rsg3E50sVttCA==" length="484985479" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
