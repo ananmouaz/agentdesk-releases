@@ -3,17 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.55.1</title>
-      <pubDate>Thu, 10 Dec 2026 11:29:57 +0000</pubDate>
-      <sparkle:version>392</sparkle:version>
-      <sparkle:shortVersionString>0.55.1</sparkle:shortVersionString>
+      <title>AgentDesk 0.56.0</title>
+      <pubDate>Sun, 13 Dec 2026 10:18:35 +0000</pubDate>
+      <sparkle:version>394</sparkle:version>
+      <sparkle:shortVersionString>0.56.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Bug Fixes</h3>
-<li>answer a message to a finished chat at once</li>
-<li>sending a message to a finished chat no longer says the app did not answer in time</li>
+<h3>Features</h3>
+<li>get new Claude Code, Codex and Antigravity versions without an app update</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.55.1/AgentDesk-x86_64.dmg" sparkle:edSignature="AVSltNsiLhUpXTgnrhU4Bz7iQrNDjCU3+1B7XzsljOirWDqBot31D01OMLG3/YGqaAn4FeHYOS/F8S8e+Ep/Dw==" length="485253764" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.56.0/AgentDesk-x86_64.dmg" sparkle:edSignature="m0Qd3hjsWJhpYyvR/uJIsJ+djZU+/QjqpJW64Mcr3QemB4hVgy8E+nQ7dg+KImzLByUSTW5hKuDrk698Q/DgCQ==" length="438725338" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
