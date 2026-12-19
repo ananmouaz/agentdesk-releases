@@ -3,17 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.58.0</title>
-      <pubDate>Sat, 19 Dec 2026 16:42:52 +0000</pubDate>
-      <sparkle:version>398</sparkle:version>
-      <sparkle:shortVersionString>0.58.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.58.1</title>
+      <pubDate>Sat, 19 Dec 2026 19:13:27 +0000</pubDate>
+      <sparkle:version>400</sparkle:version>
+      <sparkle:shortVersionString>0.58.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Features</h3>
-<li>themes color your messages, code, sidebar rows and banners like T3 Code</li>
-<li>themes now color your messages, code, sidebar rows and banners like T3 Code</li>
+<h3>Bug Fixes</h3>
+<li>typing in a chat keeps up with you again</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.58.0/AgentDesk.dmg" sparkle:edSignature="D9SVUWi/n8GZKRfG6EFM5JHcrzmBLGOLF1ANvLKsOmW+tUpZg6hEJz/mBqTANVbDVqNjpmbtB+SScVm9yhltAw==" length="791832743" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.58.1/AgentDesk.dmg" sparkle:edSignature="HYDrW8lQHVFNzUs0LUaTN62G5vELT80vDINAm2HdWqFLU70I/q6m1dwv+VqQs2E7TeezWo/SjCENAqBpyDF6Cw==" length="791825172" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
