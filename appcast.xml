@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.58.1</title>
-      <pubDate>Sat, 19 Dec 2026 19:13:27 +0000</pubDate>
-      <sparkle:version>400</sparkle:version>
-      <sparkle:shortVersionString>0.58.1</sparkle:shortVersionString>
+      <title>AgentDesk 0.59.0</title>
+      <pubDate>Sat, 19 Dec 2026 21:12:41 +0000</pubDate>
+      <sparkle:version>402</sparkle:version>
+      <sparkle:shortVersionString>0.59.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Bug Fixes</h3>
-<li>typing in a chat keeps up with you again</li>
+<h3>Features</h3>
+<li>every sheet, popup and confirmation now matches your space's look</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.58.1/AgentDesk.dmg" sparkle:edSignature="HYDrW8lQHVFNzUs0LUaTN62G5vELT80vDINAm2HdWqFLU70I/q6m1dwv+VqQs2E7TeezWo/SjCENAqBpyDF6Cw==" length="791825172" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.59.0/AgentDesk.dmg" sparkle:edSignature="pE3UF0AE+M7HL4Z1pXTyYt4ZGKTC/JAzeLcd1YxU5kitS/2R7W4go8H5Y/GRkyq3GsEGxb3v3566wggRGoxrCA==" length="791996930" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
