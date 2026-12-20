@@ -3,17 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.63.1</title>
-      <pubDate>Sun, 20 Dec 2026 17:04:58 +0000</pubDate>
-      <sparkle:version>418</sparkle:version>
-      <sparkle:shortVersionString>0.63.1</sparkle:shortVersionString>
+      <title>AgentDesk 0.64.0</title>
+      <pubDate>Sun, 20 Dec 2026 17:29:35 +0000</pubDate>
+      <sparkle:version>420</sparkle:version>
+      <sparkle:shortVersionString>0.64.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Bug Fixes</h3>
-<li>the message box matches your theme after you try one in Settings</li>
-<li>the message box takes the new theme after you try one in Settings</li>
+<h3>Features</h3>
+<li>add eight island tools and keep the island open when switching tools</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.63.1/AgentDesk.dmg" sparkle:edSignature="4zQnISIeY+41rRSv37e/Bz+jhACvRlShy6h69yskiTfuYazfZn0e0wmNLVgKo7q9Dmmjyl1FI5TGq8FI/216BA==" length="808246448" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.64.0/AgentDesk.dmg" sparkle:edSignature="HZvr+w001NYmAW0UeKfi9G6u7PjJgXxsfA/y+1T2KOrzTgpUS2rilosIuWiLYRn/Vt2Ve7L6Nqx3pgsEYdZZBA==" length="808693554" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
