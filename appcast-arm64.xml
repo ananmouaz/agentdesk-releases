@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.59.1</title>
-      <pubDate>Sat, 19 Dec 2026 23:12:06 +0000</pubDate>
-      <sparkle:version>404</sparkle:version>
-      <sparkle:shortVersionString>0.59.1</sparkle:shortVersionString>
+      <title>AgentDesk 0.60.1</title>
+      <pubDate>Sun, 20 Dec 2026 12:10:28 +0000</pubDate>
+      <sparkle:version>408</sparkle:version>
+      <sparkle:shortVersionString>0.60.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Bug Fixes</h3>
-<li>calmer status colors, settings fill the page, and list copies leave out the number</li>
+<li>the island looks cleaner, with everything shown straight on black</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.59.1/AgentDesk-arm64.dmg" sparkle:edSignature="LMiRbNVuIx0qBJodeAAXtkdk7oMZsxyQ2Pcr+Snxsmp3CMLeMpN5jETuH4dEeGWkdODyvN1Nn2D8e1rUBFa8Cw==" length="420344826" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.60.1/AgentDesk-arm64.dmg" sparkle:edSignature="KXcNSb/lEa6D7Z80HGh/WfgSZtjH2wHsqFAMRoU4Uerpuv5iNqU+RLcfNCZrloGn/N720iP2VqAMAGEF8LORAQ==" length="420412222" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
