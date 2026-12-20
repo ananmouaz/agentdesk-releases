@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.62.0</title>
-      <pubDate>Sun, 20 Dec 2026 14:28:51 +0000</pubDate>
-      <sparkle:version>414</sparkle:version>
-      <sparkle:shortVersionString>0.62.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.63.0</title>
+      <pubDate>Sun, 20 Dec 2026 14:54:47 +0000</pubDate>
+      <sparkle:version>416</sparkle:version>
+      <sparkle:shortVersionString>0.63.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>choose the island's tools and what it shows when closed</li>
+<li>use Cursor as an agent in your spaces</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.62.0/AgentDesk-arm64.dmg" sparkle:edSignature="WrDSFrdstSKXwk7j2iZBeSePR4v4TgbmoX/icK2gVUbZm9ZpLeL8EFrPlkOI6PHNqBIMwUwtO5f3//CvurksDQ==" length="420396223" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.63.0/AgentDesk-arm64.dmg" sparkle:edSignature="OrOpGrt0FHHnls+LFEZQKXt0z6jm0yFcF+ErIrHJMOWPzC7sPynoqZyzhXs/yZvDVR/8sruGkXrD9YLMGtKhDw==" length="431973175" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>

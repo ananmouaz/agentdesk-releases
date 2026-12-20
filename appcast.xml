@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.62.0</title>
-      <pubDate>Sun, 20 Dec 2026 14:34:23 +0000</pubDate>
-      <sparkle:version>414</sparkle:version>
-      <sparkle:shortVersionString>0.62.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.63.0</title>
+      <pubDate>Sun, 20 Dec 2026 15:01:15 +0000</pubDate>
+      <sparkle:version>416</sparkle:version>
+      <sparkle:shortVersionString>0.63.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>choose the island's tools and what it shows when closed</li>
+<li>use Cursor as an agent in your spaces</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.62.0/AgentDesk.dmg" sparkle:edSignature="CQ1NVTr5Pw8WPGzp2S7xNVZQsQf5kkLVToJG61PravU9wf/p4V/2KrUGhSkGYNm80MW6WG72aiVNo++YGU4aCA==" length="792205686" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.63.0/AgentDesk.dmg" sparkle:edSignature="BiK1ACHsw5fX/43WwZu6qAThgrMkQVlVc9hipTVNB0pFlknqydSTYKP759HmyP+i0gstPIwjsS5MgUCvGAikAw==" length="808266167" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
