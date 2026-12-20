@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.61.0</title>
-      <pubDate>Sun, 20 Dec 2026 13:00:29 +0000</pubDate>
-      <sparkle:version>410</sparkle:version>
-      <sparkle:shortVersionString>0.61.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.61.1</title>
+      <pubDate>Sun, 20 Dec 2026 13:22:07 +0000</pubDate>
+      <sparkle:version>412</sparkle:version>
+      <sparkle:shortVersionString>0.61.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Features</h3>
-<li>agents keep working when you close your MacBook's lid</li>
+<h3>Bug Fixes</h3>
+<li>see the pictures and videos your agents show you</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.61.0/AgentDesk-arm64.dmg" sparkle:edSignature="Ox8JT87KUtDdFjgLPCDDDKFCLmeNpb6ly2Jc/YRr1nwgQC470sz910XiEEenH5tk0wx9HtcBHCHZ6zumWP3RCA==" length="420391556" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.61.1/AgentDesk-arm64.dmg" sparkle:edSignature="UnoAXWi9LP3qGolbmtI7Mk8PL9JOqgRb6jslwBTrXwylBYZaCK5l2Ps1MwMM+ciwLhtG585xigQmm5aWqU4rBw==" length="420397041" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
