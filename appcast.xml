@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.65.0</title>
-      <pubDate>Sun, 20 Dec 2026 21:18:11 +0000</pubDate>
-      <sparkle:version>422</sparkle:version>
-      <sparkle:shortVersionString>0.65.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.66.0</title>
+      <pubDate>Mon, 21 Dec 2026 13:10:05 +0000</pubDate>
+      <sparkle:version>424</sparkle:version>
+      <sparkle:shortVersionString>0.66.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>agents can hand work to helper agents and get the results back</li>
+<li>see projects, providers and waiting questions at a glance in the island</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.65.0/AgentDesk.dmg" sparkle:edSignature="X1Ulo1BaUpMIkL50pv1v9o5gxTY4npME7iMUhDfxYk1QT62e7k18P5G3S2seDZ+Xz8M2GOucOd87mg7n1kBGCg==" length="808743309" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.66.0/AgentDesk.dmg" sparkle:edSignature="6Jv6U6IGK2dO7cTgpFtuYQ9N9Jy3ZbZ6cVdLz+qcqyDlrAcjdHPaLU/0PqdqvXYDARXrhmJi1MuF9PW9eNmWDA==" length="808714819" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
