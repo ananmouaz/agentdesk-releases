@@ -3,17 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.67.0</title>
-      <pubDate>Wed, 23 Dec 2026 11:45:18 +0000</pubDate>
-      <sparkle:version>426</sparkle:version>
-      <sparkle:shortVersionString>0.67.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.68.0</title>
+      <pubDate>Thu, 24 Dec 2026 13:47:56 +0000</pubDate>
+      <sparkle:version>428</sparkle:version>
+      <sparkle:shortVersionString>0.68.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>agents can see and download Gmail attachments</li>
-<li>agents can see Gmail attachments and save them to your Mac</li>
+<li>see urgent questions first and keep drafts when switching chats</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.67.0/AgentDesk-arm64.dmg" sparkle:edSignature="zQpit/xlcZn9s0K+enrLAIUyNyIrq4/3zqagyi52Kyr/nZ/UPpOYBeABYNQ1SMgTdEcAsdyyFOg0//+CdtIpCQ==" length="432407454" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.68.0/AgentDesk-arm64.dmg" sparkle:edSignature="pLRAVZRmplea8UIr/ZuIA97Y+CXYRmVzu/sSp3xzWpj8Y+tqnnscJLNevmIGPJoVwcnRmlvcKRkinBLui0MuCg==" length="432411570" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
