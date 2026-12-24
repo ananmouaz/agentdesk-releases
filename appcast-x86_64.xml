@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.69.0</title>
-      <pubDate>Thu, 24 Dec 2026 19:57:29 +0000</pubDate>
-      <sparkle:version>430</sparkle:version>
-      <sparkle:shortVersionString>0.69.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.70.0</title>
+      <pubDate>Thu, 24 Dec 2026 20:24:03 +0000</pubDate>
+      <sparkle:version>432</sparkle:version>
+      <sparkle:shortVersionString>0.70.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>meet the Code Eyes app icon and default theme for new spaces</li>
+<li>see when agents need you and when work is complete</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.69.0/AgentDesk-x86_64.dmg" sparkle:edSignature="fV1IABtyt6MzL/D+KB2SYswejUmo9+CgMKc5dOwDPX3urohDs+2TIqvnWOqLH8djlTzuTflvQBysm8e0ToaFCg==" length="452008236" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.70.0/AgentDesk-x86_64.dmg" sparkle:edSignature="Ia/zSuE0B4j89iybx0G0r0jm5fweubJT7ZS4wlokFu1FaSDbdRIIzEcUV5kM1xV96KXLzVyLm770mO+yHlJ+CA==" length="452114231" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
