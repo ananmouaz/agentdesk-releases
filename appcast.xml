@@ -3,16 +3,17 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.70.0</title>
-      <pubDate>Thu, 24 Dec 2026 20:28:59 +0000</pubDate>
-      <sparkle:version>432</sparkle:version>
-      <sparkle:shortVersionString>0.70.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.70.1</title>
+      <pubDate>Fri, 25 Dec 2026 12:10:44 +0000</pubDate>
+      <sparkle:version>434</sparkle:version>
+      <sparkle:shortVersionString>0.70.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h3>Features</h3>
-<li>see when agents need you and when work is complete</li>
+<h3>Bug Fixes</h3>
+<li>chats feel like ChatGPT and Claude, and the empty space at the bottom of every page is gone</li>
+<li>chats feel like ChatGPT and Claude, with no empty space at the bottom</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.70.0/AgentDesk.dmg" sparkle:edSignature="FcJ03F1PM4Als+MpODNoLO5bCiuXDWjFyIWOydRSBsJRmQWgDSxio5MuJL0+x7gD5dwVw4PFNB4CUT2IoS/nDQ==" length="809147156" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.70.1/AgentDesk.dmg" sparkle:edSignature="YA5z/9t0hdbNVnw383MW2x2LvBPFo/ocNHf0zWU6j0imy0Dh8xqxLSrg1Ze8T+FVKA0RnziYumflK15iUP7DCQ==" length="809152677" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
