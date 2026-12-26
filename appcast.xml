@@ -3,16 +3,16 @@
   <channel>
     <title>AgentDesk</title>
     <item>
-      <title>AgentDesk 0.71.0</title>
-      <pubDate>Fri, 25 Dec 2026 12:34:15 +0000</pubDate>
-      <sparkle:version>436</sparkle:version>
-      <sparkle:shortVersionString>0.71.0</sparkle:shortVersionString>
+      <title>AgentDesk 0.72.0</title>
+      <pubDate>Sat, 26 Dec 2026 11:15:35 +0000</pubDate>
+      <sparkle:version>439</sparkle:version>
+      <sparkle:shortVersionString>0.72.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h3>Features</h3>
-<li>the island comes alive, and your focus timer always stays in view</li>
+<li>a calmer, sharper main window with what needs you always on top</li>
       ]]></description>
-      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.71.0/AgentDesk.dmg" sparkle:edSignature="O+ugpaUVBVC2duKYXHr1hesq3UPiQbFHdgO+TifVdrXYR6sFuDIM2x4363/6uJfp1ClG9DWsThmd5+pFop4eCA==" length="809286645" type="application/octet-stream"/>
+      <enclosure url="https://github.com/ananmouaz/agentdesk-releases/releases/download/v0.72.0/AgentDesk.dmg" sparkle:edSignature="h887LVapuPTKDTN7ECIGAGrNL50RVN2IKvbHXnK7t9QKATsk64m+FceDTeTzohhPKNxyoHFzDlM1qzUze1hCDA==" length="809686914" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
